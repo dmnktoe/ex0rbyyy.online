@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background-color: #e0e0e0;
+    background-color: #969696;
     line-height: 1.2;
     margin: 0;
     padding: 0;
@@ -47,7 +47,7 @@ p {
 }
 
 .copyright {
-    color: #9f9f9f;
+    color: #5b5b5b;
     font-size: 11px;
     text-align: right;
     width: 100%;
@@ -69,6 +69,7 @@ p {
     max-width: 700px;
     position: relative;
     width: 100%;
+    min-width: 700px;
 }
 
 .content .text {
@@ -90,6 +91,17 @@ p {
 }
 
 .content img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 2px;
+}
+
+.sidebar {
+    padding: 45px 0;
+    width: 700px;
+}
+
+.sidebar img {
     max-width: 100%;
     height: auto;
     margin-bottom: 2px;
