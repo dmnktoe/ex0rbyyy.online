@@ -42,7 +42,7 @@ p {
     color: red;
     filter: blur(0.5px);
     text-shadow: red 0 0 8px;
-    width: 1600px;
+    min-width: 1600px;
     z-index: 999;
 }
 
