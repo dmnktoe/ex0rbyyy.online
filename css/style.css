@@ -42,16 +42,11 @@ p {
     color: red;
     filter: blur(0.5px);
     text-shadow: red 0 0 8px;
+    width: 1600px;
     z-index: 999;
 }
 
-@media (max-width: 2560px) {
-    .chatart {
-        width: 1600px;
-    }
-}
-
-@media (max-width: 768px) {
+@media only screen and (hover: none) and (pointer: coarse) {
     .chatart {
         width: 2500px;
     }
