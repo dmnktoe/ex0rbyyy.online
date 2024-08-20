@@ -42,9 +42,8 @@ p {
     color: red;
     filter: blur(0.5px);
     text-shadow: red 0 0 8px;
-    min-width: 1365px;
+    width: 1600px;
     z-index: 999;
-    max-width: 1365px;
 }
 
 .copyright {
